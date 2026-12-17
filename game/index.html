@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover,maximum-scale=1,user-scalable=no">
+<title>Scrapyard Tycoon</title><link rel="icon" href="../favicon.svg">
+<link rel="stylesheet" href="./game.css">
+<script defer src="./js/data.js"></script>
+<script defer src="./js/simulation.js"></script>
+<script defer src="./js/rendering.js"></script>
+<script defer src="./js/ui.js"></script>
+<script defer src="./js/touch.js"></script>
+<script defer src="./js/main.js"></script></head>
+<body>
+<canvas id="world"></canvas>
+<div id="front"></div>
+<div id="hud" hidden>
+<div class="plate" id="stats"></div>
+<div class="plate" id="risk"></div>
+<div class="plate" id="battle" hidden></div>
+<div class="plate" id="hint"></div>
+<div id="prompt"></div>
+<div id="pickup" role="status" hidden></div>
+<div class="plate" id="dock"></div>
+<button id="details" data-act="details" hidden>Device • I</button>
+<div id="touchControls">
+  <div id="stick" hidden><i></i></div>
+  <button id="action" class="primary" data-act="useTouch">Use</button>
+  <button id="moveBuild" data-act="moveBuild">Move</button>
+  <div id="placement">
+    <button data-act="cancelPlacement">Cancel</button>
+    <button data-act="rotate">Rotate</button>
+    <button data-act="place" class="primary">Place</button>
+  </div>
+</div>
+</div>
+<div id="turnTablet">Turn your iPad sideways to play.</div>
+<div id="shade" hidden>
+<section id="panel">
+<header></header>
+<div id="body"></div>
+<footer></footer></section></div>
+<div id="result" hidden aria-live="polite"></div>
+<div id="notice"></div>
+<div id="sleepScene" hidden>
+<section>
+<h1 id="newDay"></h1>
+<strong id="earned"></strong></section>
+<small id="skipNight"></small></div></body></html>

@@ -1,44 +1,41 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Coming Soon | atxbennett.com</title>
-  <style>
-    body {
-      margin: 0;
-      padding: 0;
-      background: #111;
-      color: #f5f5f5;
-      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      height: 100vh;
-      text-align: center;
-      flex-direction: column;
-    }
-    h1 {
-      font-size: 3em;
-      margin-bottom: 0.2em;
-    }
-    p {
-      font-size: 1.2em;
-      max-width: 600px;
-      margin: 0 auto;
-      opacity: 0.8;
-    }
-    footer {
-      position: absolute;
-      bottom: 1em;
-      font-size: 0.9em;
-      opacity: 0.5;
-    }
-  </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Scrapyard Tycoon | ATXBennett</title>
+  <meta name="description" content="Play Scrapyard Tycoon, a browser game by ATXBennett. Salvage junk, repair machines and defend your yard.">
+  <meta property="og:image" content="https://atxbennett.com/yard.png">
+  <link rel="icon" href="./favicon.svg">
+  <link rel="stylesheet" href="./site.css">
 </head>
 <body>
-  <h1>🚧 Coming Soon 🚧</h1>
-  <p>This site is under construction — check back soon for updates on my projects, experience, and resume.</p>
-  <footer>&copy; 2025 Austin Bennett | atxbennett.com</footer>
+  <header><strong>ATXBennett</strong><a href="#controls">Controls ↓</a></header>
+  <main>
+    <section>
+      <div>
+        <small>01 / Browser game</small>
+        <h1>Scrapyard<br><span>Tycoon</span></h1>
+        <p>Marcus has a broken printer, a patch of dirt and five minutes until nightfall. Turn scrap into working machines and keep the raiders out.</p>
+        <a class="play" href="./game/">▶ &nbsp; Play Scrapyard Tycoon</a>
+        <small>Landscape · Touch or keyboard + mouse</small>
+      </div>
+      <figure>
+        <img src="./yard.png" width="1280" height="800" alt="Marcus in the yard beside the old office, surrounded by salvage piles.">
+        <figcaption>Day 01 &nbsp; / &nbsp; The old yard</figcaption>
+      </figure>
+    </section>
+    <aside id="controls">
+      <h2>Controls</h2>
+      <dl>
+        <div><dt>WASD / Arrows</dt><dd>Walk</dd></div>
+        <div><dt>E</dt><dd>Use or hold to gather</dd></div>
+        <div><dt>Tab</dt><dd>Inventory &amp; build</dd></div>
+        <div><dt>Click / R</dt><dd>Place / rotate</dd></div>
+        <div><dt>Esc</dt><dd>Pause &amp; save</dd></div>
+      </dl>
+      <p>Progress saves in this browser at dawn. Before switching devices or clearing site data, press Esc, choose Export Save and copy the text somewhere safe.</p>
+    </aside>
+  </main>
 </body>
 </html>
